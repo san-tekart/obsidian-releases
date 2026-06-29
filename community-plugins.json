@@ -36454,5 +36454,12 @@
     "author": "SaintByte",
     "description": "Checker Spell by Mistal AI. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "saintbyte/obsidian_mistal_spell_checker"
+  },
+  {
+    "id": "hilo",
+    "name": "Hilo",
+    "author": "San",
+    "description": "Multi-color highlights using Obsidian's native ==text== syntax.",
+    "repo": "opellen/Hilo"
   }
 ]
